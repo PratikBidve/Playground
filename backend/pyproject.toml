@@ -19,6 +19,10 @@ dependencies = [
     "sentry-sdk[fastapi]>=2.0.0,<3.0.0",
     "pyjwt<3.0.0,>=2.8.0",
     "pwdlib[argon2,bcrypt]>=0.3.0",
+    "passlib[bcrypt]>=1.7.4",
+    "celery[redis]>=5.3.0,<6.0.0",
+    "redis>=5.0.0,<6.0.0",
+    "flower>=2.0.0,<3.0.0",
 ]
 
 [dependency-groups]
@@ -28,6 +32,7 @@ dev = [
     "ruff<1.0.0,>=0.2.2",
     "prek>=0.2.24,<1.0.0",
     "coverage<8.0.0,>=7.4.3",
+    "pytest-celery>=0.0.0",
 ]
 
 [build-system]
